@@ -36,6 +36,8 @@ draw circle
 
 draw filled circle
 
+[[https://j.gifs.com/nZl3GE.gif]]
+
 ## clip([x, y, w, h])
 
 set screen clipping region
@@ -90,11 +92,13 @@ set pixel colour
 
 ## rect(x0, y0, x1, y1, [col])
 
-draw rectangle
+draw a rectangle
 
 ## rectfill(x0, y0, x1, y1, [col])
 
 draw filled rectangle
+
+[[https://j.gifs.com/76MGDr.gif]]
 
 ## sget(x, y)
 
