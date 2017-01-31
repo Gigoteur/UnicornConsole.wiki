@@ -1,14 +1,6 @@
-# Audio
+The API is available for all plugins, but some are still in development.
 
-## music([n, [fade_len, [channel_mask]]])
-
-play music; n = -1: stop
-
-## sfx(n, [channel, [offset]])
-
-play sfx; n = -1: stop in channel; n = -2: release loop in channel
-
-# Cart Data
+# Cart Data [WIP]
 
 ## cartdata(id)
 
