@@ -1,13 +1,13 @@
-## Compatible API with Pico-8
+# Compatible API with Pico-8
 
-### Audio
+## Audio
 
 API | Python | Lua
 ------------ | ------------- | -------------
 sfx | :red_circle: | :red_circle:
 music | :red_circle: | :red_circle:
 
-### Cart Data
+## Cart Data
 
 API | Python | Lua
 ------------ | ------------- | -------------
@@ -15,7 +15,7 @@ cartdata | :red_circle: | :red_circle:
 dget | :red_circle: | :red_circle:
 dset | :red_circle: | :red_circle:
 
-### Graphics
+## Graphics
 
 API | Python | Lua
 ------------ | ------------- | -------------
@@ -42,14 +42,14 @@ sget | :white_check_mark: | :white_check_mark:
 spr | :white_check_mark: | :white_check_mark:
 sspr | :white_check_mark: | :white_check_mark:
 
-### Input
+## Input
 
 API | Python | Lua
 ------------ | ------------- | -------------
 btn | :white_check_mark: | :white_check_mark:
 btnp | :white_check_mark: | :white_check_mark:
 
-### Map
+## Map
 
 API | Python | Lua
 ------------ | ------------- | -------------
@@ -57,7 +57,7 @@ map | :white_check_mark: (spr_map) | :white_check_mark:
 mget | :white_check_mark: | :white_check_mark:
 mset | :white_check_mark: | :white_check_mark:
 
-### Math
+## Math
 
 API | Python | Lua
 ------------ | ------------- | -------------
@@ -78,7 +78,7 @@ shl | :white_check_mark: | :white_check_mark:
 shr | :white_check_mark: | :white_check_mark:
 sub | :white_check_mark: | :white_check_mark:
 
-### Memory
+## Memory
 
 API | Python | Lua
 ------------ | ------------- | -------------
@@ -87,7 +87,7 @@ memcpy | :red_circle: | :red_circle:
 memset | :red_circle: | :red_circle:
 reload | :red_circle: | :red_circle:
 
-### Peek Poke
+## Peek Poke
 
 API | Python | Lua
 ------------ | ------------- | -------------
