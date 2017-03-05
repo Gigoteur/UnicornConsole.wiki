@@ -46,6 +46,14 @@ set default color
 
 set cursor and CR/LF margin position
 
+## ellipse(x, y, rx, ry, [col])
+
+draw ellipse
+
+## ellipsefill(x, y, rx, ry, [col])
+
+draw filled ellipse
+
 ## fget(n, [f])
 
 get values of sprite flags
