@@ -145,3 +145,4 @@ get map value
 set map value
 
 
+# Palettes
