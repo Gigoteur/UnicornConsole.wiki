@@ -26,9 +26,9 @@ clip | :white_check_mark: | :white_check_mark:
 cls | :white_check_mark: | :white_check_mark:
 color | :white_check_mark: | :white_check_mark:
 cursor | :red_circle: | :red_circle:
-fget | :red_circle: | :red_circle:
+fget | :white_check_mark: | :white_check_mark:
 flip | :red_circle: | :red_circle:
-fset | :red_circle: | :red_circle:
+fset | :white_check_mark: | :white_check_mark:
 line | :white_check_mark: | :white_check_mark:
 print | :white_check_mark: (px8_print) | :white_check_mark:
 pal | :white_check_mark: | :white_check_mark:
