@@ -2,7 +2,9 @@
 
 ## Create a simple game
 
-## Handle huge map
+## Handle huge MAP
+
+## MAP from noise !! 
 
 ## Use a physical engine
 
