@@ -1,18 +1,4 @@
-The API is available for all plugins, but some are still in development.
-
-# Cart Data [WIP]
-
-## cartdata(id)
-
-open cart data named id (once per execution!)
-
-## dget(idx)
-
-get number at index
-
-## dset(idx, val)
-
-set number at index to value
+The API is available for Python/Lua.
 
 # Graphics
 
@@ -41,10 +27,6 @@ clear screen; col = clear color
 ## color(col)
 
 set default color
-
-## cursor(x, y)
-
-set cursor and CR/LF margin position
 
 ## ellipse(x, y, rx, ry, [col])
 
@@ -120,7 +102,7 @@ draw texture from spritesheet
 
 draw trigon
 
-# Input
+# Keyboard Input
 
 ## btn([i, [p]])
 
@@ -130,9 +112,11 @@ get button i state for player p
 
 only true when the button was not pressed the last frame; repeats every 4 frames after button held for 15 frames
 
+# Mouse input
+
 # Map
 
-## map(cel_x, cel_y, sx, sy, cel_w, cel_h, [layer])
+## map(cel_x, cel_y, sx, sy, cel_w, cel_h, [layer]) [Python: **spr_map**]
 
 draw map; layers from flags; sprite 0 is empty
 
@@ -144,5 +128,21 @@ get map value
 
 set map value
 
+# Math
 
+# Memory [**WIP**]
 # Palettes
+
+# Cart Data [**WIP**]
+
+## cartdata(id)
+
+open cart data named id (once per execution!)
+
+## dget(idx)
+
+get number at index
+
+## dset(idx, val)
+
+set number at index to value
