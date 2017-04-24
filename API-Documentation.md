@@ -4,7 +4,7 @@ The API is available for Python/Lua.
 
 ## camera([x, y])
 
-set camera position
+Set the camera position
 
 ## circ(x, y, r, [col])
 
@@ -40,10 +40,6 @@ draw filled ellipse
 
 get values of sprite flags
 
-## flip()
-
-flip screen back buffer (30fps)
-
 ## fset(n, [f], v)
 
 set values of sprite flags
@@ -52,25 +48,25 @@ set values of sprite flags
 
 draw line
 
-## pal(c0, c1, [p])
+## pal(c0, c1)
 
-switch colour 0 to colour 1; p = 0 = draw palette; p = 1 = screen palette
+Switch the color c0 to color c1.
 
 ## palt(col, t)
 
-set transparency for colour to t (bool)
+Set the transparency for color 'col', where 't' is a boolean
 
 ## pget(x, y)
 
-get pixel colour
+Get the pixel color in x/y coordinate
 
 ## print(str, [x, y, [col]])
 
 print string
 
-## pset(x, y, [col])
+## pset(x, y, col)
 
-set pixel colour
+Set the pixel color with the value 'col' in x/y coordinate
 
 ## rect(x0, y0, x1, y1, [col])
 
@@ -118,31 +114,18 @@ only true when the button was not pressed the last frame; repeats every 4 frames
 
 ## map(cel_x, cel_y, sx, sy, cel_w, cel_h, [layer]) [Python: **spr_map**]
 
-draw map; layers from flags; sprite 0 is empty
+Draw map; layers from flags; sprite 0 is empty
 
 ## mget(x, y)
 
-get map value
+Get a map value
 
 ## mset(x, y, v)
 
-set map value
+Set a map value
 
 # Math
 
 # Memory [**WIP**]
-# Palettes
-
+# Palettes [**WIP**]
 # Cart Data [**WIP**]
-
-## cartdata(id)
-
-open cart data named id (once per execution!)
-
-## dget(idx)
-
-get number at index
-
-## dset(idx, val)
-
-set number at index to value
