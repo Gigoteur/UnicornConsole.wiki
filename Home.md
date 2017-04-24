@@ -2,9 +2,18 @@
 
 ## Create a simple game
 
+It is fairly easy to create a simple game with PX8.
+
+You could create directly a P8 empty file with at least the section code (python/lua):
+```
+px8 / python cartridge
+version 1
+__python__
+```
+
 ## Handle huge MAP
 
-## MAP from noise !! 
+## Dynamically MAP generation
 
 ## Use a physical engine
 
