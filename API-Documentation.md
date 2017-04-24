@@ -8,21 +8,24 @@ Set the camera position
 
 ## circ(x, y, r, [col])
 
-draw circle
+Draw a circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
 
 ## circfill(x, y, r, [col])
 
-draw filled circle
+Draw a filled circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
 
 [[https://j.gifs.com/nZl3GE.gif]]
 
 ## clip([x, y, w, h])
 
-set screen clipping region
+Set a screen clipping region where:
+* x/y are the coordinate
+* w is the width
+* h is the height
 
-## cls([col])
+## cls()
 
-clear screen; col = clear color
+Clear the screen.
 
 ## color(col)
 
