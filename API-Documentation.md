@@ -3,6 +3,24 @@ The API is available for Python/Lua.
     + [camera](#camera)
     + [circ](#circ)
     + [circfill](#circfill)
+    + [clip](#clip)
+    + [cls](#cls)
+    + [color](#color)
+    + [ellipse](#ellipse)
+    + [ellipsefill](#ellipsefill)
+    + [fget](#fget)
+    + [line](#line)
+    + [pal](#pal)
+    + [palt](#palt)
+    + [pget](#pget)
+    + [print](#print)
+    + [pset](#pset)
+    + [rect](#rect)
+    + [rectfill](#rectfill)
+    + [sget](#sget)
+    + [spr](#spr)
+    + [sspr](#sspr)
+    + [trigon](#trigon)
 
 # Graphics
 
@@ -26,88 +44,127 @@ Draw a filled circle in 'x/y' coordinate with the radius 'r' and the color 'col'
 
 [[https://j.gifs.com/nZl3GE.gif]]
 
-## clip([x, y, w, h])
+## clip
+
+`clip([x, y, w, h])`
 
 Set a screen clipping region where:
 * x/y are the coordinate
 * w is the width
 * h is the height
 
-## cls()
+## cls
 
 Clear the screen.
 
-## color(col)
+## color
+
+`color(col)`
 
 set default color
 
-## ellipse(x, y, rx, ry, [col])
+## ellipse
 
-draw ellipse
+`ellipse(x, y, rx, ry, [col])`
 
-## ellipsefill(x, y, rx, ry, [col])
+Draw an ellipse
+
+## ellipsefill
+
+`ellipsefill(x, y, rx, ry, [col])`
 
 draw filled ellipse
 
-## fget(n, [f])
+## fget
+
+`fget(n, [f])`
 
 get values of sprite flags
 
-## fset(n, [f], v)
+## fset
+
+`fset(n, [f], v)`
 
 set values of sprite flags
 
-## line(x0, y0, x1, y1, [col])
+## line
+
+`line(x0, y0, x1, y1, [col])`
 
 draw line
 
-## pal(c0, c1)
+## pal
+
+`pal(c0, c1)`
 
 Switch the color c0 to color c1.
 
-## palt(col, t)
+## palt
+
+`palt(col, t)`
 
 Set the transparency for color 'col', where 't' is a boolean
 
-## pget(x, y)
+## pget
+
+`pget(x, y)`
 
 Get the pixel color in x/y coordinate
 
-## print(str, [x, y, [col]])
+## print
 
-print string
+`print (str, [x, y, [col]])`
+python -> **px8_print**
 
-## pset(x, y, col)
+Display a string on the screen
+
+## pset
+
+`pset(x, y, col)`
 
 Set the pixel color with the value 'col' in x/y coordinate
 
-## rect(x0, y0, x1, y1, [col])
+## rect
+
+`rect(x0, y0, x1, y1, [col])`
 
 draw a rectangle
 
-## rectfill(x0, y0, x1, y1, [col])
+## rectfill
+
+`rectfill(x0, y0, x1, y1, [col])`
 
 draw filled rectangle
 
 [[https://j.gifs.com/76MGDr.gif]]
 
-## sget(x, y)
+## sget
+
+`sget(x, y)`
 
 get spritesheet pixel colour
 
-## spr(n, x, y, [w, h], [flip_x], [flip_y])
+## spr
+
+`spr(n, x, y, [w, h], [flip_x], [flip_y])`
 
 draw sprite
 
-## sset(x, y, [col])
+## sset
+
+`sset(x, y, [col])`
 
 set spritesheet pixel colour
 
-## sspr(sx, sy, sw, sh, dx, dy, [dw, dh], [flip_x], [flip_y])
+## sspr
+
+`sspr(sx, sy, sw, sh, dx, dy, [dw, dh], [flip_x], [flip_y])`
 
 draw texture from spritesheet
 
-## trigon(x1, y1, x2, y2, x3, y3, [col])
+## trigon
+
+`trigon(x1, y1, x2, y2, x3, y3, [col])`
 
 draw trigon
 
