@@ -232,6 +232,14 @@ spr(0, 20, 20)
 
 ![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-4.png)
 
+You could display this sprite as much as you want, everywhere:
+```
+    for i in range(0, 124, 8):
+        spr(0, i, 20)
+```
+
+![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-5.png)
+
 
 
 ### Draw me a crab
