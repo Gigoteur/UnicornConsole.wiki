@@ -226,20 +226,33 @@ __gfx__
 ```
 
 Let's display this sprite with [spr](https://github.com/Gigoteur/PX8/wiki/API-Documentation#spr) at the location 20, 20:
-```
+```py
 spr(0, 20, 20)
 ```
 
 ![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-4.png)
 
 You could display this sprite as much as you want, everywhere:
-```
+```py
     for i in range(0, 124, 8):
         spr(0, i, 20)
 ```
 
 ![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-5.png)
 
+And of course, you could flip horizontally or vertically the sprite by using the latest arguments:
+```py
+    for i in range(0, 124, 8):
+        spr(0, i, 29, flip_x=True)
+
+    for i in range(0, 124, 8):
+        spr(0, i, 38, flip_y=True)
+
+
+    for i in range(0, 124, 8):
+        spr(0, i, 47, flip_x=True, flip_y=True)
+```
+![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-6.png)
 
 
 ### Draw me a crab
