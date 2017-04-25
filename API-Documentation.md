@@ -21,6 +21,15 @@ The API is available for Python/Lua.
     + [spr](#spr)
     + [sspr](#sspr)
     + [trigon](#trigon)
+  * [MAP](#map)
+    + [map](#map)
+    + [mget](#mget)
+    + [mset](#mset)
+  * [Math](#math)
+  * [Memory](#memory)
+  * [Mouse Input](#mouse_input)
+  * [Palettes](#palettes)
+  * [Cart Data](#cart_data)
 
 # Graphics
 
@@ -114,7 +123,7 @@ Get the pixel color in x/y coordinate
 ## print
 
 `print (str, [x, y, [col]])`
-python -> **px8_print**
+[Python: **px8_print**]
 
 Display a string on the screen
 
@@ -178,24 +187,30 @@ get button i state for player p
 
 only true when the button was not pressed the last frame; repeats every 4 frames after button held for 15 frames
 
-# Mouse input
-
 # Map
 
-## map(cel_x, cel_y, sx, sy, cel_w, cel_h, [layer]) [Python: **spr_map**]
+## map
+
+`map(cel_x, cel_y, sx, sy, cel_w, cel_h, [layer])`
+
+[Python: **spr_map**]
 
 Draw map; layers from flags; sprite 0 is empty
 
-## mget(x, y)
+## mget
+
+`mget(x, y)`
 
 Get a map value
 
-## mset(x, y, v)
+## mset
+
+`mset(x, y, v)`
 
 Set a map value
 
 # Math
-
 # Memory [**WIP**]
+# Mouse input [**WIP**]
 # Palettes [**WIP**]
 # Cart Data [**WIP**]
