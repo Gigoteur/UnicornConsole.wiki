@@ -4,14 +4,49 @@
 
 It is fairly easy to create a simple game with PX8.
 
-You could create directly a P8 empty file with at least the section code (python/lua):
+You could create directly a P8 empty file with at least the section code (__python__ or __lua__), with the 3 functions that will be called by the engine.
+
+* _init : Called once on startup, mainly to initialize your variables
+* _update: Called once per visible frame, mainly to get keyboard input for example
+* _draw: Called once per visible frame, mainly to draw things on the screen :)
+
 ```
 px8 / python cartridge
 version 1
 __python__
+
+def _init():
+  pass
+
+def _update():
+  pass
+
+def _draw():
+  px8_print("Hello World", 40, 64, 1)
 ```
 
-## Handle huge MAP
+You can test it with:
+```
+./px8 -s 4 demos/helloworld/helloworld.p8
+```
+
+And normally you will be able to see:
+
+![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot.png)
+
+### Draw me a rectangle
+
+### Draw me a sprite
+
+### Draw me a crab
+
+### Move a crab
+
+### Add a background
+
+### Handle collision
+
+## Use huge MAP
 
 ## Dynamically MAP generation
 
