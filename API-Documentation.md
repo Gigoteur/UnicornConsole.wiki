@@ -19,6 +19,7 @@ The API is available for Python/Lua.
     + [rectfill](#rectfill)
     + [sget](#sget)
     + [spr](#spr)
+    + [sset](#sset)
     + [sspr](#sspr)
     + [trigon](#trigon)
   * [MAP](#map)
@@ -37,19 +38,27 @@ The API is available for Python/Lua.
 
 `camera([x, y])`
 
-Set the camera position
+Set the camera position.
+
+* _x_/_y_ are the coordinates to set the camera, and they could be optional (in this case, 0/0 will be used)
 
 ## circ
 
 `circ(x, y, r, [col])`
 
-Draw a circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
+Draw a circle:
+*  _x_/_y_ are the coordinates
+* _r_ is the radius of the circle
+* _col_ is the color of the circle
 
 ## circfill
 
 `circfill(x, y, r, [col])`
 
-Draw a filled circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
+Draw a filled circle:
+*  _x_/_y_ are the coordinates
+* _r_ is the radius of the circle
+* _col_ is the color of the circle
 
 [[https://j.gifs.com/nZl3GE.gif]]
 
@@ -157,7 +166,15 @@ get spritesheet pixel colour
 
 `spr(n, x, y, [w, h], [flip_x], [flip_y])`
 
-draw sprite
+Draw a sprite:
+* _n_ is the sprite number
+* _x_/_y_ are the coordinate
+* _w_ and _h_ specify how many sprites wide to blit and are 1/1 values by default
+* _flip_x_ to flip horizontally the sprite
+* _flip_y_ to flip vertically the sprite
+
+Color 0 will be transparent by default (see [palt](https://github.com/Gigoteur/PX8/wiki/API-Documentation#palt)
+
 
 ## sset
 
