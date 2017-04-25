@@ -1,16 +1,26 @@
 The API is available for Python/Lua.
+  * [Graphics](#graphics)
+    + [camera](#camera)
+    + [circ](#circ)
+    + [circfill](#circfill)
 
 # Graphics
 
-## camera([x, y])
+## camera
+
+`camera([x, y])`
 
 Set the camera position
 
-## circ(x, y, r, [col])
+## circ
+
+`circ(x, y, r, [col])`
 
 Draw a circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
 
-## circfill(x, y, r, [col])
+## circfill
+
+`circfill(x, y, r, [col])`
 
 Draw a filled circle in 'x/y' coordinate with the radius 'r' and the color 'col'.
 
