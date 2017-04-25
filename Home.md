@@ -36,7 +36,7 @@ And normally you will be able to see:
 
 ### Draw me a rectangle
 
-In order to draw a simple rectangle on the screen, we will use the 'rect' function, by providing the top left and bottom right coordinates. Let's add that in the draw function:
+In order to draw a simple rectangle on the screen, we will use the [rect](https://github.com/Gigoteur/PX8/wiki/API-Documentation#rect) function, by providing the top left and bottom right coordinates. Let's add that in the draw function:
 ```
 def _draw():
     px8_print("Hello World", 40, 64, 1)
@@ -225,11 +225,12 @@ __gfx__
 ...
 ```
 
-Let's display this sprite with 'spr':
+Let's display this sprite with [spr](https://github.com/Gigoteur/PX8/wiki/API-Documentation#spr) at the location 20, 20:
 ```
-spr(0, 20, 20, 1, 1, True, True)
+spr(0, 20, 20)
 ```
 
+![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-4.png)
 
 
 
