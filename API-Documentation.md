@@ -26,6 +26,9 @@ The API is available for Python/Lua.
     + [map](#map)
     + [mget](#mget)
     + [mset](#mset)
+  * [Noise](#noise)
+    + [noise](#noise)
+    + [noise_set_seed](#noise_set_seed)
   * [Math](#math)
   * [Memory](#memory)
   * [Mouse Input](#mouse_input)
@@ -225,6 +228,16 @@ Get a map value
 `mset(x, y, v)`
 
 Set a map value
+
+# Noise
+
+## noise
+
+`noise(x, y, z)`
+
+## noise_set_seed
+
+`noise_set_seed(x)`
 
 # Math
 # Memory [**WIP**]
