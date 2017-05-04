@@ -27,12 +27,12 @@ def _draw():
 
 You can test it with:
 ```
-./px8 -s 4 demos/helloworld/helloworld.p8
+./px8 -s 4 examples/helloworld/helloworld.p8
 ```
 
 And normally you will be able to see:
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot.png)
 
 ### Draw me a rectangle
 
@@ -45,7 +45,7 @@ def _draw():
 
 The last parameter is the color value, by default from 0 to 15 (you could add more colors, let's see that later), from the following [palettes](https://github.com/Gigoteur/PX8/tree/master/sys/assets/palettes). By default we are using the pico8 [palette](https://github.com/Gigoteur/PX8/blob/master/sys/assets/palettes/pico-8.gpl), so 7 is for 'white':
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-1.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-1.png)
 
 ### Draw me a sprite
 
@@ -185,14 +185,14 @@ __gfx__
 
 You could directly modify each value in your file, or use the editor:
 ```
-./px8 -s 4 -e ./demos/helloworld/helloworld.p8 
+./px8 -s 4 -e ./examples/helloworld/helloworld.p8 
 ```
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-2.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-2.png)
 
 So let's add a simple sprite in the first entry:
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-3.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-3.png)
 
 and save it with F5.
 
@@ -230,7 +230,7 @@ Let's display this sprite with [spr](https://github.com/Gigoteur/PX8/wiki/API-Do
 spr(0, 20, 20)
 ```
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-4.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-4.png)
 
 You could display this sprite as much as you want, everywhere:
 ```py
@@ -238,7 +238,7 @@ You could display this sprite as much as you want, everywhere:
         spr(0, i, 20)
 ```
 
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-5.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-5.png)
 
 And of course, you could flip horizontally or vertically the sprite by using the latest arguments:
 ```py
@@ -252,7 +252,7 @@ And of course, you could flip horizontally or vertically the sprite by using the
     for i in range(0, 124, 8):
         spr(0, i, 47, flip_x=True, flip_y=True)
 ```
-![](https://github.com/Gigoteur/PX8/raw/master/demos/helloworld/helloworld-screenshot-6.png)
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-6.png)
 
 
 ### Draw me a crab
@@ -271,7 +271,7 @@ And of course, you could flip horizontally or vertically the sprite by using the
 
 It is simple with Python support to use for example the [Pymunk](http://www.pymunk.org/en/latest/) physical engine.
 
-Please check the example in the [demos](https://github.com/Gigoteur/PX8/tree/master/demos/pymunk) directory.
+Please check the example in the [demos](https://github.com/Gigoteur/PX8/tree/master/examples/pymunk) directory.
 
 ![](http://i.imgur.com/1Cykf86.gif)
 ![](http://i.imgur.com/ySLiMqp.gif)
