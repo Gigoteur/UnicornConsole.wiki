@@ -23,17 +23,113 @@ def _update():
   pass
 
 def _draw():
+  cls()
   px8_print("Hello World", 40, 64, 1)
 ```
 
 With Lua:
 ```lua
 
+function _init()
+end
+
+function _update()
+end
+
+function _draw()
+  cls()
+  print("Hello World", 40, 64, 1)
+end
 ```
 
 With Rust:
 ```rust
 
+extern crate px8;
+extern crate sdl2;
+extern crate time;
+extern crate rand;
+#[macro_use]
+extern crate log;
+extern crate fern;
+
+use std::sync::{Arc, Mutex};
+
+use px8::px8::math;
+use px8::frontend;
+use px8::gfx;
+use px8::cartridge;
+use px8::px8::{RustPlugin};
+use px8::config::Players;
+
+pub struct HelloWorld {
+    pub sprite_filename: String,
+    pub t: i32,
+}
+
+impl HelloWorld {
+    pub fn new(sprite_filename: String) -> HelloWorld {
+        HelloWorld {
+            sprite_filename: sprite_filename,
+            t: 0,
+        }
+    }
+}
+
+impl RustPlugin for HelloWorld {
+    fn init(&mut self, screen: Arc<Mutex<gfx::Screen>>) -> f64 {
+        match cartridge::Cartridge::parse(self.sprite_filename.clone(), false) {
+            Ok(c) => screen.lock().unwrap().set_sprites(c.gfx.sprites),
+            Err(e) => panic!("Impossible to load the assets {:?}", e),
+        }
+
+        return 0.;
+    }
+
+    fn update(&mut self, _players: Arc<Mutex<Players>>) -> f64 {
+        debug!("HelloWorld update");
+
+        self.t += 1;
+
+        return 0.;
+    }
+
+    fn draw(&mut self, screen: Arc<Mutex<gfx::Screen>>) -> f64 {
+        debug!("HelloWorld draw");
+
+        screen.lock().unwrap().cls();
+        screen.lock().unwrap().print("Hello World".to_string(), 40, 64, 1);
+
+        return 0.;
+    }
+}
+
+
+fn main() {
+    let logger_config = fern::DispatchConfig {
+        format: Box::new(|msg: &str, level: &log::LogLevel, _location: &log::LogLocation| {
+            format!("[{}][{}] {}", time::now().strftime("%Y-%m-%d][%H:%M:%S").unwrap(), level, msg)
+        }),
+        output: vec![fern::OutputConfig::stdout(), fern::OutputConfig::file("output.log")],
+        level: log::LogLevelFilter::Trace,
+    };
+
+    if let Err(e) = fern::init_global_logger(logger_config, log::LogLevelFilter::Info) {
+        panic!("Failed to initialize global logger: {}", e);
+    }
+
+
+    let helloworld_example = HelloWorld::new("./examples/helloworld/helloworld.dpx8".to_string());
+
+    let mut frontend = match frontend::Frontend::init(px8::gfx::Scale::Scale4x, false, true) {
+        Err(error) => panic!("{:?}", error),
+        Ok(frontend) => frontend
+    };
+
+    frontend.px8.register(helloworld_example);
+    frontend.start("./sys/config/gamecontrollerdb.txt".to_string());
+    frontend.run_native_cartridge();
+}
 ```
 
 
@@ -46,6 +142,8 @@ You can test it with:
 And normally you will be able to see:
 
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot.png)
+
+In this piece of code we used the function [print](https://github.com/Gigoteur/PX8/wiki/API-Documentation#print) (to display a message) and [cls](https://github.com/Gigoteur/PX8/wiki/API-Documentation#cls) (to clear the screen)
 
 ### Draw me a rectangle
 
@@ -203,7 +301,7 @@ You could directly modify each value in your file, or use the editor:
 
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-2.png)
 
-So let's add a simple sprite in the first entry:
+So let's add simple sprites in the first entries:
 
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-3.png)
 
