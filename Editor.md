@@ -1,5 +1,28 @@
 # Editor
 
-# Sprite editor
+You can edit a cartridge (p8/px8) by using the argument '-e':
+```
+./px8 -s 4 -e ./examples/helloworld/helloworld.p8 
+```
 
-# Map editor
+You could alternate between the editor and the running code with 'F6' and save the save with 'F5'.
+
+The first window that you will see is to edit sprite. You can switch between sprite and map editor by clicking here:
+![](https://github.com/Gigoteur/PX8/raw/master/doc/editor-1.png)
+
+## Sprite editor
+
+You can access to each sprite and zoom in or zoom out with the default key 'z' to select a group of sprites:
+![](https://github.com/Gigoteur/PX8/raw/master/doc/editor-2.png)
+
+and move the sprite with the cursors to move it:
+![](https://github.com/Gigoteur/PX8/raw/master/doc/editor-3.gif)
+
+and you can edit the sprite content:
+![](https://github.com/Gigoteur/PX8/raw/master/doc/editor-4.gif)
+
+and modify the sprite flags:
+![](https://github.com/Gigoteur/PX8/raw/master/doc/editor-5.gif)
+
+
+## Map editor
