@@ -1,6 +1,6 @@
 # Welcome to the PX8 wiki!
 
-## Create a simple game
+## Introduction
 
 It is fairly easy to create a simple game with PX8.
 
@@ -10,6 +10,7 @@ You could create directly a P8 empty file with at least the section code (__pyth
 * _update: Called once per visible frame, mainly to get keyboard input for example
 * _draw: Called once per visible frame, mainly to draw things on the screen :)
 
+With Python:
 ```
 px8 / python cartridge
 version 1
@@ -24,6 +25,18 @@ def _update():
 def _draw():
   px8_print("Hello World", 40, 64, 1)
 ```
+
+With Lua:
+```lua
+
+```
+
+With Rust:
+```rust
+
+```
+
+
 
 You can test it with:
 ```
@@ -194,6 +207,8 @@ So let's add a simple sprite in the first entry:
 
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-3.png)
 
+![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-3-bis.png)
+
 and save it with F5.
 
 You will notice that it is not super easy to save the data and the code in the same file, and slow down your workflow. So we could split our example in a PX8 file that will contains references to the code and data:
@@ -255,15 +270,13 @@ And of course, you could flip horizontally or vertically the sprite by using the
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-6.png)
 
 
-### Draw me a crab
+## Hello World
 
-### Move a crab
+Let's took our first example and edit it a little bit to change some sprites.
 
-### Add a background
+## Space Shooter
 
-### Handle collision
-
-## Use huge MAP
+## Huge MAP
 
 ## Dynamically MAP generation
 
