@@ -8,6 +8,7 @@ You can edit a cartridge (p8/px8) by using the argument '-e':
 You could alternate between the editor and the running code with 'F6' and save the save with 'F5'.
 
 The first window that you will see is to edit sprite. You can switch between sprite and map editor by clicking here:
+
 ![](https://github.com/Gigoteur/PX8/raw/master/docs/editor-1.png)
 
 ## Sprite editor
