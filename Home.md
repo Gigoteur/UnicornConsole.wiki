@@ -374,6 +374,27 @@ Let's took our first example and edit it a little bit to change some sprites.
 
 ## Space Shooter
 
+You could find the original tutorial [here](https://ztiromoritz.github.io/pico-8-shooter/).
+
+I converted everything to the Python support and I added new chapters.
+
+### Draw ship on screen
+### Animate propulsion 
+### Basic ship movement
+### Fire laser bullets 
+### Remove bullets, if they leave screen
+### Draw enemies
+### Move enemies
+### Points and health
+### Collision 1: Clean up and preparation
+### Collision 2: Define boxes
+### Collision 3: Collide boxes
+### Change states
+### Health, game over, immortality
+### Explosions
+### Stars
+### Enemy movement and respawn
+
 ## Huge MAP
 
 ## Dynamically MAP generation
