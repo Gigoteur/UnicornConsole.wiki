@@ -379,10 +379,205 @@ You could find the original tutorial [here](https://ztiromoritz.github.io/pico-8
 I converted everything to the Python support and I added new chapters.
 
 ### Draw ship on screen
-### Animate propulsion 
+
+[Source](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/tutorials/tut_1.p8)
+
+```python
+class Ship(object):
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+ship = None
+
+def _init():
+    global ship
+    ship = Ship(x=60,y=60)
+
+def _update():
+    pass
+
+def _draw():
+    cls()
+    spr(1,ship.x,ship.y)
+```
+
+![](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/img/1.gif)
+
+### Animate propulsion
+
+
+[Source](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/tutorials/tut_2.p8)
+
+```python
+class Ship(object):
+    def __init__(self, x, y, sp):
+        self.x = x
+        self.y = y
+        self.sp = sp
+
+T=0
+ship = None
+
+def _init():
+ global ship
+ ship = Ship(sp=1,x=60,y=60)
+
+
+def _update():
+ global T, ship
+
+ T=T+1
+ if(T%6<3):
+  ship.sp=1
+ else:
+  ship.sp=2
+
+
+def _draw():
+ global ship
+ cls()
+ spr(ship.sp,ship.x,ship.y)
+
+```
+
+![](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/img/2.gif)
+
 ### Basic ship movement
-### Fire laser bullets 
+
+[Source](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/tutorials/tut_3.p8)
+
+```python
+class Ship(object):
+    def __init__(self, x, y, sp):
+        self.x = x
+        self.y = y
+        self.sp = sp
+
+T=0
+ship = None
+
+def _init():
+    global ship
+    ship = Ship(sp=1,x=60,y=60)
+
+
+def _update():
+    global T, ship
+
+    T=T+1
+    if(T%6<3):
+        ship.sp=1
+    else:
+        ship.sp=2
+
+    if btn(0):
+        ship.x-=1
+    if btn(1):
+        ship.x+=1
+    if btn(2):
+        ship.y-=1
+    if btn(3):
+        ship.y+=1
+
+def _draw():
+    global ship
+    cls()
+    spr(ship.sp,ship.x,ship.y)
+```
+
+![](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/img/3.gif)
+
+### Fire laser bullets
+
+[Source](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/tutorials/tut_4.p8)
+
+```python
+class Ship(object):
+    def __init__(self, x, y, sp):
+        self.x = x
+        self.y = y
+        self.sp = sp
+
+class Bullet(object):
+    def __init__(self, sp, x, y, dx, dy):
+        self.sp = sp
+        self.x = x
+        self.y = y
+        self.dx = dx
+        self.dy = dy
+
+    def update(self):
+        self.x+=self.dx
+        self.y+=self.dy
+
+    def draw(self):
+        spr(self.sp, self.x, self.y)
+
+
+class Bullets(object):
+    def __init__(self):
+        self.bullets = []
+
+    def add(self, sp, x, y, dx, dy):
+        self.bullets.append(Bullet(sp, x, y, dx, dy))
+
+    def update(self):
+        for b in self.bullets:
+            b.update()
+
+    def draw(self):
+        for b in self.bullets:
+            b.draw()
+
+T=0
+ship = None
+B = Bullets()
+
+def _init():
+    global ship
+    ship = Ship(sp=1,x=60,y=60)
+
+def fire():
+    global ship, B
+    B.add(3, ship.x, ship.y, 0, -3)
+
+def _update():
+    global T, ship, B
+
+    T=T+1
+
+    B.update()
+
+    if(T%6<3):
+        ship.sp=1
+    else:
+        ship.sp=2
+
+    if btn(0):
+        ship.x-=1
+    if btn(1):
+        ship.x+=1
+    if btn(2):
+        ship.y-=1
+    if btn(3):
+        ship.y+=1
+    if btnp(4):
+        fire()
+
+def _draw():
+    global ship, B
+
+    cls()
+    spr(ship.sp,ship.x,ship.y)
+    B.draw()
+```
+
+![](https://github.com/Gigoteur/PX8/raw/master/examples/spaceshooter/img/4.gif)
+
+ 
 ### Remove bullets, if they leave screen
+
 ### Draw enemies
 ### Move enemies
 ### Points and health
