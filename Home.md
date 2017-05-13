@@ -1,7 +1,5 @@
 # Welcome to the PX8 wiki!
 
-## Introduction
-
 It is fairly easy to create a simple game with PX8.
 
 You could create directly a P8 empty file with at least the section code ("\_\_python\_\_" or "\_\_lua\_\_"), with the 3 functions that will be called by the engine.
@@ -145,7 +143,7 @@ And normally you will be able to see:
 
 In this piece of code we used the function [print](https://github.com/Gigoteur/PX8/wiki/API-Documentation#print) (to display a message) and [cls](https://github.com/Gigoteur/PX8/wiki/API-Documentation#cls) (to clear the screen)
 
-### Draw me a rectangle
+## Draw me a rectangle
 
 In order to draw a simple rectangle on the screen, we will use the [rect](https://github.com/Gigoteur/PX8/wiki/API-Documentation#rect) function, by providing the top left and bottom right coordinates. Let's add that in the draw function:
 ```
@@ -158,7 +156,7 @@ The last parameter is the color value, by default from 0 to 15 (you could add mo
 
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-1.png)
 
-### Draw me a sprite
+## Draw me a sprite
 
 A sprite in PX8 is a 8x8 pixels data located in the sprite section. To draw a sprite you need to add the sprite section in your file. Let's add one:
 
