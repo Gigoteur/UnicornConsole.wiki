@@ -366,21 +366,3 @@ And of course, you could flip horizontally or vertically the sprite by using the
         spr(0, i, 47, flip_x=True, flip_y=True)
 ```
 ![](https://github.com/Gigoteur/PX8/raw/master/examples/helloworld/helloworld-screenshot-6.png)
-
-
-## Hello World
-
-Let's took our first example and edit it a little bit to change some sprites.
-
-## Huge MAP
-
-## Dynamically MAP generation
-
-## Use a physical engine
-
-It is simple with Python support to use for example the [Pymunk](http://www.pymunk.org/en/latest/) physical engine.
-
-Please check the example in the [demos](https://github.com/Gigoteur/PX8/tree/master/examples/pymunk) directory.
-
-![](http://i.imgur.com/1Cykf86.gif)
-![](http://i.imgur.com/ySLiMqp.gif)
