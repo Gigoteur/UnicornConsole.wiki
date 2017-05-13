@@ -4,7 +4,7 @@
 
 It is fairly easy to create a simple game with PX8.
 
-You could create directly a P8 empty file with at least the section code (__python__ or __lua__), with the 3 functions that will be called by the engine.
+You could create directly a P8 empty file with at least the section code ("\_\_python\_\_" or "\_\_lua\_\_"), with the 3 functions that will be called by the engine.
 
 * _init : Called once on startup, mainly to initialize your variables
 * _update: Called once per visible frame, mainly to get keyboard input for example
@@ -42,7 +42,7 @@ function _draw()
 end
 ```
 
-With Rust:
+If you want to do the same in **Rust**, you will need a little bit more work:
 ```rust
 
 extern crate px8;
