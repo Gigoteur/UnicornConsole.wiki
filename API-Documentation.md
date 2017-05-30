@@ -9,6 +9,7 @@ The API is available for Python/Lua.
     + [ellipse](#ellipse)
     + [ellipsefill](#ellipsefill)
     + [fget](#fget)
+    + [font](#font)
     + [line](#line)
     + [pal](#pal)
     + [palt](#palt)
@@ -101,6 +102,12 @@ draw filled ellipse
 `fget(n, [f])`
 
 get values of sprite flags
+
+## font
+
+`font(name)`
+
+Change the font policy ("pico8", "bbc", "cbmII", "appleII")
 
 ## fset
 
