@@ -11,6 +11,7 @@ The API is available for Python/Lua.
     + [fget](#fget)
     + [font](#font)
     + [line](#line)
+    + [mode](#mode)
     + [pal](#pal)
     + [palt](#palt)
     + [pget](#pget)
@@ -120,6 +121,15 @@ set values of sprite flags
 `line(x0, y0, x1, y1, [col])`
 
 draw line
+
+## mode
+
+`mode(width, height, [aspect_ratio])`
+
+Change the screen mode resolution dynamically.
+
+* width and height are in pixels
+* aspect ratio is an optional floating point value defining the shape of the viewport. 1.0 is square, 2.0 is twice as wide as it is high. So you can now write cinemascope games :-)
 
 ## pal
 
