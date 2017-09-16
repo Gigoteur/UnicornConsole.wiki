@@ -1,3 +1,5 @@
-# Huge MAP
+# Simple map
 
-# Dynamically MAP generation
+# Huge map
+
+# Dynamically map generation with the noise generator
