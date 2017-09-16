@@ -9,7 +9,7 @@ You could create directly a P8 empty file with at least the section code ("\_\_p
 * _draw: Called once per visible frame, mainly to draw things on the screen :)
 
 With Python:
-```
+```python
 px8 / python cartridge
 version 1
 __python__
